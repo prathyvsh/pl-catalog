@@ -34,6 +34,24 @@ Arend is a theorem prover based on its own take on Constructive Homotopy Type Th
 
 AssemblyScript inherits basic TypeScript syntax but leaves out all of complex type features. On the other hand AssemblyScript type system is completely mandatory and strict (no Any or Unknown types) thus guiding compiler optimizations. Speaking of which, AssemblyScript employs [[http://webassembly.github.io/binaryen/][Binaryen]] as a compiler back-end implementing its own specific optimizations on top of it. In addition to that it features three options for a run-time system ranging from no run-time at all with completely manual memory management to an advanced GC that still supports manual triggering. Not mentioning hand-crafted standard library implementing state-of-the-art numerical and sorting algorithms. :)
 
+** [[https://astry.censera.space/][Astry]]
+
+#+BEGIN_HTML
+<p align="center">
+  <img
+    src="https://raw.githubusercontent.com/Censera/astry/refs/heads/entry/res/astry.svg"
+    alt="Astry logo"
+    width="260"
+  />
+</p>
+#+END_HTML
+
+A compiled systems programming language designed for game development.
+Its self-hosted compiler uses LLVM for code generation.
+
+- Repository: https://github.com/Censera/astry
+- Documentation: https://astry.censera.space/
+
 ** [[http://arturo-lang.io/][Arturo]]
 
 Repo: https://github.com/arturo-lang/arturo
